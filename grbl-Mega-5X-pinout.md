@@ -1,3 +1,28 @@
 # grbl-Mega-5X pinout on the RAMPS 1.4
+As defined in [cpu_map.h](https://github.com/fra589/grbl-Mega-5X/blob/edge/grbl/cpu_map.h) :  
+### OUTPUTS
+- X, Y & Z motors are in their standard place,
+- Axis 4 (default to A) motor is at the E0 place and axis 5 (default to B) motor is at the E1 place,
+- Spindle enable is on D4
+- Spindle direction is on D5
+- Spindle PWM is on D8
+- Coolant mist is on D9
+- Coolant flood is on D10
+### INPUTS
+- X, Y & Z end stops for min and max are in their standard place too,
+- Axis 4 & 5 end stops are on those pins on Aux-2,
+   - Axis 4 min end stop is on D42,
+   - Axis 4 max end stop is on D40,
+   - Axis 5 min end stop is on D44,
+   - Axis 5 max end stop is on D59,
+- Probe switch or sensor is on A15,
+- Reset switch (soft reset) is on A9,
+- Feed hold switch is on A10,
+- Cycle start switch is on A11,
+- Safety door switch is on A12,
+
+Location of ports by their name is here : [Arduinomega1-4connectors.png](http://reprap.org/mediawiki/images/c/ca/Arduinomega1-4connectors.png)
+
+---
 
 ![grbl-Mega-5X Pin Diagram](https://github.com/fra589/grbl-Mega-5X/blob/edge/doc/images/grbl-Mega-5X_Wiring.svg)
