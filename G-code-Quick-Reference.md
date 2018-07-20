@@ -22,7 +22,7 @@
 - G93, G94: Feedrate Modes
 - M0, M2, M30: Program Pause and End
 - M3, M4, M5: Spindle Control
-  - Laser mode alters the operation of M3, M4, and spindle speed S word changes. See Laser Mode.
+  - Laser mode alters the operation of M3, M4, and spindle speed S word changes. See [Laser Mode](https://github.com/fra589/grbl-Mega-5X/wiki/Laser-Mode).
 - M7* , M8, M9: Coolant Control
 - M56* : Parking Motion Override Control
   - Grbl-specific parking motion override control with an M56 command, where `M56 P0`temporarily disables parking motions and `M56`/`M56 Px` with `x` greater than zero re-enables them.
