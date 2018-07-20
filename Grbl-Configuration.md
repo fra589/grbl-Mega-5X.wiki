@@ -50,7 +50,7 @@ The `$x=val` indicates a particular setting with its setting value.
 `$x=val` - Save Grbl setting
 The `$x=val` command saves or alters a Grbl setting, which can be done manually by sending this command when connected to Grbl through a serial terminal program. You can check if Grbl has received and stored your setting correctly by typing `$$` to view the system settings again.
 
-Grbl settings:
+### Grbl settings:
 
 $0 – Step pulse, microseconds
 Stepper drivers are rated for a certain minimum step pulse length. Check the data sheet or just try some numbers. You want the shortest pulses the stepper drivers can reliably recognize. If the pulses are too long, you might run into trouble when running the system at very high feed and pulse rates, because the step pulses can begin to overlap each other. We recommend something around 10 microseconds, which is the default value.
