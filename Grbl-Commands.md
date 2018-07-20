@@ -1,5 +1,5 @@
 
-'$' Commands
+### '$' Commands
 
 The `$` system commands provide additional controls for the user, such as printing feedback on the current G-code parser modal state or running the homing cycle.
 
@@ -113,7 +113,7 @@ This command will disable everything, shutting down the spindle, coolant, and st
 This feature is useful if you need to automatically de-power everything at the end of a job by adding this command at the end of your g-code program. Nice to have when you are leaving your machine unattended and want to power down everything automatically. Only a reset exits the sleep state.
 
 ----------
-Realtime commands
+### Realtime commands
 
 Realtime commands are single control characters that may be sent to Grbl to command and perform an action in real-time, which means that they can be sent at anytime, anywhere, and Grbl will immediately respond, regardless of what it is doing at the time. These commands include a reset, feed hold, resume, status report query, and overrides.
 
