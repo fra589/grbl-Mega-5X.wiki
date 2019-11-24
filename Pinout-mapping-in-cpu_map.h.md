@@ -3,7 +3,7 @@ First, search for Arduino Mega pinout picture on the web, perhaps you can find a
 ![Arduino Mega pinout diagram](https://github.com/fra589/grbl-Mega-5X/blob/edge/doc/images/arduino-mega-pinout-diagram.png)
 In this picture, you will find all you need to translate mappings between AVR ATmega2560 CPU physical pins and port pins, Arduino pin names and pins numbers, pins functions, ...  
   
-In the file cpu_map.h, the mapping used by the 4 to 6 axis version is defined in the `CPU_MAP_2560_RAMPS_BOARD` section.  
+In the file cpu_map.h, the mapping used by the 4 to 6 axis version is defined in the `#define CPU_MAP_2560_RAMPS_BOARD` section.  
 For example, by default, the step pin of the axis number 0 (by default X axis) is defined on Arduino port A0. Searching for A0 in the Arduino Mega pinout diagram picture, you will find Arduino's A0 is the CPU port pin PF0. This mean the CPU port number is F and the CPU port bit is 0.
 To define this in cpu_map.h, there is 2 lines definitions :  
 ```
