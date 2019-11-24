@@ -1,5 +1,5 @@
 # How-to change the hardware mapping of Grbl in cpu_map.h
-First, search for Arduino Mega pinout picture on the web, perhaps you can find a picture like this (or a better one:smile:):  
+First, search for Arduino Mega pinout picture on the web, perhaps you can find a picture like this (or a better one :smile:):  
 ![Arduino Mega pinout diagram](https://github.com/fra589/grbl-Mega-5X/blob/edge/doc/images/arduino-mega-pinout-diagram.png)
 In this picture, you will find all you need to translate mappings between AVR ATmega2560 CPU physical pins and port pins, Arduino pin names and pins numbers, pins functions, ...  
   
