@@ -2,50 +2,54 @@
 To view the settings, type `$$` and press enter after connecting to Grbl. Grbl should respond with a list of the current system settings, as shown in the example below. All of these settings are persistent and kept in EEPROM, so if you power down, these will be loaded back up the next time you power up your Arduino.
 The `$x=val` indicates a particular setting with its setting value. 
 
-| Settings and sample values | Description                   |
-| -------------------------- | ----------------------------- |
-| $0                         | Step pulse, microseconds      |
-| $1                         | Step idle delay, milliseconds |
-| $2                         | Step port invert, mask        |
-| $3                         | Direction port invert, mask   |
-| $4                         | Step enable invert, boolean   |
-| $5                         | Limit pins invert, boolean    |
-| $6                         | Probe pin invert, boolean     |
-| $10                        | Status report, mask           |
-| $11                        | Junction deviation, mm        |
-| $12                        | Arc tolerance, mm             |
-| $13                        | Report inches, boolean        |
-| $20                        | Soft limits, boolean          |
-| $21                        | Hard limits, boolean          |
-| $22                        | Homing cycle, boolean         |
-| $23                        | Homing dir invert, mask       |
-| $24                        | Homing feed, mm/min           |
-| $25                        | Homing seek, mm/min           |
-| $26                        | Homing debounce, milliseconds |
-| $27                        | Homing pull-off, mm           |
-| $30                        | Max spindle speed, RPM        |
-| $31                        | Min spindle speed, RPM        |
-| $32                        | Laser mode, boolean           |
-| $100                       | X steps/mm                    |
-| $101                       | Y steps/mm                    |
-| $102                       | Z steps/mm                    |
-| $103                       | A steps/deg                   |
-| $104                       | B steps/deg                   |
-| $110                       | X Max rate, mm/min            |
-| $111                       | Y Max rate, mm/min            |
-| $112                       | Z Max rate, mm/min            |
-| $113                       | A Max rate, deg/min           |
-| $114                       | B Max rate, deg/min           |
-| $120                       | X Acceleration, mm/sec^2      |
-| $121                       | Y Acceleration, mm/sec^2      |
-| $122                       | Z Acceleration, mm/sec^2      |
-| $123                       | A Acceleration, deg/sec^2     |
-| $124                       | B Acceleration, deg/sec^2     |
-| $130                       | X Max travel, mm              |
-| $131                       | Y Max travel, mm              |
-| $132                       | Z Max travel, mm              |
-| $133                       | A Max travel, deg             |
-| $134                       | B Max travel, deg             |
+| Settings and sample values | Description                         | Default value code #define                |
+| -------------------------- | ----------------------------------- | ----------------------------------------- |
+| $0                         | Step pulse, microseconds            | default.h DEFAULT_STEP_PULSE_MICROSECONDS |
+| $1                         | Step idle delay, milliseconds       | default.h DEFAULT_STEPPER_IDLE_LOCK_TIME  |
+| $2                         | Step port invert, mask              | default.h DEFAULT_STEPPING_INVERT_MASK    |
+| $3                         | Direction port invert, mask         | default.h DEFAULT_DIRECTION_INVERT_MASK   |
+| $4                         | Step enable invert, boolean         | default.h DEFAULT_INVERT_ST_ENABLE        |
+| $5                         | Limit pins invert, boolean          | default.h DEFAULT_INVERT_LIMIT_PINS       |
+| $6                         | Probe pin invert, boolean           | default.h DEFAULT_INVERT_PROBE_PIN        |
+| $10                        | Status report, mask                 | default.h DEFAULT_STATUS_REPORT_MASK      |
+| $11                        | Junction deviation, mm              | default.h DEFAULT_JUNCTION_DEVIATION      |
+| $12                        | Arc tolerance, mm                   | default.h DEFAULT_ARC_TOLERANCE           |
+| $13                        | Report inches, boolean              | default.h DEFAULT_REPORT_INCHES           |
+| $20                        | Soft limits, boolean                | default.h DEFAULT_SOFT_LIMIT_ENABLE       |
+| $21                        | Hard limits, boolean                | default.h DEFAULT_HARD_LIMIT_ENABLE       |
+| $22                        | Homing cycle, boolean               | default.h DEFAULT_HOMING_ENABLE           |
+| $23                        | Homing dir invert, mask             | default.h DEFAULT_HOMING_DIR_MASK         |
+| $24                        | Homing feed, mm/min                 | default.h DEFAULT_HOMING_FEED_RATE        |
+| $25                        | Homing seek, mm/min                 | default.h DEFAULT_HOMING_SEEK_RATE        |
+| $26                        | Homing debounce, milliseconds       | default.h DEFAULT_HOMING_DEBOUNCE_DELAY   |
+| $27                        | Homing pull-off, mm                 | default.h DEFAULT_HOMING_PULLOFF          |
+| $30                        | Max spindle speed, RPM              | default.h DEFAULT_SPINDLE_RPM_MAX         |
+| $31                        | Min spindle speed, RPM              | default.h DEFAULT_SPINDLE_RPM_MIN         |
+| $32                        | Laser mode, boolean                 | default.h DEFAULT_LASER_MODE              |
+| $100                       | Axis 1 (X) steps/unit (mm or deg)   | default.h DEFAULT_AXIS1_STEPS_PER_UNIT    |
+| $101                       | Axis 2 (Y) steps/unit               | default.h DEFAULT_AXIS2_STEPS_PER_UNIT    |
+| $102                       | Axis 3 (Z) steps/unit               | default.h DEFAULT_AXIS3_STEPS_PER_UNIT    |
+| $103                       | Axis 4 (A) steps/unit               | default.h DEFAULT_AXIS4_STEPS_PER_UNIT    |
+| $104                       | Axis 5 (B) steps/unit               | default.h DEFAULT_AXIS5_STEPS_PER_UNIT    |
+| $105                       | Axis 6 (C) steps/unit               | default.h DEFAULT_AXIS6_STEPS_PER_UNIT    |
+| $110                       | Axis 1 (X) Max rate, unit/min       | default.h DEFAULT_AXIS1_MAX_RATE          |
+| $111                       | Axis 2 (Y) Max rate, unit/min       | default.h DEFAULT_AXIS2_MAX_RATE          |
+| $112                       | Axis 3 (Z) Max rate, unit/min       | default.h DEFAULT_AXIS3_MAX_RATE          |
+| $113                       | Axis 4 (A) Max rate, unit/min       | default.h DEFAULT_AXIS4_MAX_RATE          |
+| $114                       | Axis 5 (B) Max rate, unit/min       | default.h DEFAULT_AXIS5_MAX_RATE          |
+| $115                       | Axis 6 (C) Max rate, unit/min       | default.h DEFAULT_AXIS6_MAX_RATE          |
+| $120                       | Axis 1 (X) Acceleration, unit/sec^2 | default.h DEFAULT_AXIS1_ACCELERATION      |
+| $121                       | Axis 2 (Y) Acceleration, unit/sec^2 | default.h DEFAULT_AXIS2_ACCELERATION      |
+| $122                       | Axis 3 (Z) Acceleration, unit/sec^2 | default.h DEFAULT_AXIS3_ACCELERATION      |
+| $123                       | Axis 4 (A) Acceleration, unit/sec^2 | default.h DEFAULT_AXIS4_ACCELERATION      |
+| $124                       | Axis 5 (B) Acceleration, unit/sec^2 | default.h DEFAULT_AXIS5_ACCELERATION      |
+| $125                       | Axis 6 (c) Acceleration, unit/sec^2 | default.h DEFAULT_AXIS6_ACCELERATION      |
+| $130                       | Axis 1 (X) Max travel, unit         | default.h DEFAULT_AXIS1_MAX_TRAVEL        |
+| $131                       | Axis 2 (Y) Max travel, unit         | default.h DEFAULT_AXIS2_MAX_TRAVEL        |
+| $132                       | Axis 3 (Z) Max travel, unit         | default.h DEFAULT_AXIS3_MAX_TRAVEL        |
+| $133                       | Axis 4 (A) Max travel, unit         | default.h DEFAULT_AXIS4_MAX_TRAVEL        |
+| $134                       | Axis 5 (B) Max travel, unit         | default.h DEFAULT_AXIS5_MAX_TRAVEL        |
+| $135                       | Axis 6 (C) Max travel, unit         | default.h DEFAULT_AXIS6_MAX_TRAVEL        |
 
 `$x=val` - Save Grbl setting
 The `$x=val` command saves or alters a Grbl setting, which can be done manually by sending this command when connected to Grbl through a serial terminal program. You can check if Grbl has received and stored your setting correctly by typing `$$` to view the system settings again.
