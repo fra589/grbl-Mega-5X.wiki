@@ -2,7 +2,7 @@
 To view the settings, type `$$` and press enter after connecting to Grbl. Grbl should respond with a list of the current system settings, as shown in the example below. All of these settings are persistent and kept in EEPROM, so if you power down, these will be loaded back up the next time you power up your Arduino.
 The `$x=val` indicates a particular setting with its setting value. 
 
-| Setting   | Description                         | config.h #define                |
+| Setting   | Description                         | defaults.h #define              |
 | --------- | ----------------------------------- | ------------------------------- |
 | $0        | Step pulse, microseconds            | DEFAULT_STEP_PULSE_MICROSECONDS |
 | $1        | Step idle delay, milliseconds       | DEFAULT_STEPPER_IDLE_LOCK_TIME  |
