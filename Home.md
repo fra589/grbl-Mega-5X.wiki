@@ -1,7 +1,7 @@
 ***
 _Welcome to the grbl-Mega-5X wiki! Please feel free to modify these pages to help keep Grbl up-to-date!_
 
-![GitHub Logo](https://github.com/gnea/gnea-Media/blob/master/Grbl%20Logo/Grbl%20Logo%20250px.png?raw=true)
+![GitHub Logo](https://github.com/fra589/grbl-Mega-5X/blob/edge/doc/images/Mega-5X-logo.svg)
 
 ***
 
@@ -15,7 +15,7 @@ Grbl includes full acceleration management with look ahead. That means the contr
 
 * [Licensing](https://github.com/fra589/grbl-Mega-5X/blob/edge/COPYING): Grbl is free software, released under the GPLv3 license.
 
-* For more information and help, check out our **[Wiki pages!](https://github.com/gnea/grbl/wiki)** If you find that the information is out-dated, please to help us keep it updated by editing it or notifying our community! Thanks!
+* For more information and help, check out the original **[Wiki pages!](https://github.com/gnea/grbl/wiki)** If you find that the information is out-dated, please to help us keep it updated by editing it or notifying our community! Thanks!
 
 * Lead Developer: Gauthier Brière (France) aka @fra589
 
