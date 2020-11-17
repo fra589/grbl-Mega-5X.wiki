@@ -1,7 +1,15 @@
 # grbl-Mega-5X pinout on the RAMPS 1.4
 As defined in [cpu_map.h](https://github.com/fra589/grbl-Mega-5X/blob/edge/grbl/cpu_map.h) :  
 ### OUTPUTS
-- X, Y & Z motors are in their standard place,
+- X, Y & Z motors are in their standard place of the RAMPS shield board,
+   | Axis number | Program index | Default axis name | Step pin | Direction pin | Disable pin |
+   | ---: | ---: | :---: | :---: | :---: | :---: |
+   | 1 | axis[0] | X | A0 | A1 | D38 |
+   | 2 | axis[1] | Y | A6 | A7 | A2 |
+   | 3 | axis[2] | Z | D46 | D48 | A8 |
+   | 4 | axis[3] | A | D26 | D28 | D24 |
+   | 5 | axis[4] | B | D36 | D34 | D30 |
+   | 6 | axis[5] | C | D49 | D51 | D53 |
 - Axis 4 (default to A) motor is at the E0 place and axis 5 (default to B) motor is at the E1 place,
 - Spindle enable is on D4
 - Spindle direction is on D5
