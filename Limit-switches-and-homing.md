@@ -7,7 +7,7 @@ This development is based on the use of the RAMPS expansion card which offers 2 
 ## Default wiring
 by default, the limit switches must be wired between ground and the following pins on the Arduino board:  
 
-| Axe | Pin min | Pin max |
+| Axis | Pin min | Pin max |
 | --- | :-: | :-: |
 | AXIS_1 (X) | D3 | D2 |
 | AXIS_2 (Y) | D14 | D15 |
@@ -77,7 +77,7 @@ Each bit of the $23 parameter controls the direction of an axis, starting with t
 If several axes must go in the direction of the min, simply add the values.  
 Examples:  
 
-| Axe N° +/-,... | Binary | Decimal |
+| Axis N° +/-,... | Binary | Decimal |
 | --- | :-: | --: |
 | 1-, 2-, 3+, 4+, 5+, 6+ | 00000011 | 2 + 1 = 3 |
 | 1-, 2+, 3-, 4+, 5+, 6+ | 00000101 | 4 + 1 = 5 |
@@ -110,7 +110,7 @@ By default, the definition of the homing cycle is as follows:
 To activate the homing of 2 simultaneous axes, necessary in particular when using cloned axes, for example 5 axes including X and Y clones defined as follows:
 ```
   #define N_AXIS 5            // Number of axes
-  #define N_AXIS_LINEAR 5     // Number of linears axis
+  #define N_AXIS_LINEAR 5     // Number of linear axes
 ```
 
 (...)
@@ -149,7 +149,7 @@ The first phase (feed) whose speed is defined by $25 is used to contact the limi
 After this phase, we repeat the same thing, but this time at slow speed, controlled by the parameter $24, in order to be much more precise in determining the position.  
 
 ## Homing distance
-Grbl defines a maximum distance for the search for limit switches with a value of 1.5 times the maximum distance of each axis. The maximum distance of each axis is controlled by the parameters $130 to $135 for, respectively, axes 1 to 6 if defined.  
+Grbl defines a maximum distance for the search for limit switches with a value of 1.5 times the maximum distance of each axis. The maximum distance of each axis is controlled by the parameters $130 to $135 for, respectively, axis 1 to 6 if defined.  
 If in this distance, the limit switch is not actuated, Grbl will lock and trigger the alarm 9.  
 After this phase, each axis will reverse by a distance defined by $27 to ensure that the end sensors are disengaged.  
 
