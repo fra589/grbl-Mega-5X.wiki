@@ -64,7 +64,7 @@ The homing directions are controlled by the $23 parameter.
 When $23 equals 0, all homing directions go towards the maximum (direction +) for each axis.  
 Each bit of the $23 parameter controls the direction of an axis, starting with the right (low weight bit) for axis 1 (X)  
 
-| Axis N° +/-,... | Valeur binaire | Valeur décimale |
+| Axis N° +/-,... | Binary | Decimal  |
 | --- | :-: | --: |
 | 1+, 2+, 3+, 4+, 5+, 6+ | 00000000 | 0 |
 | 1-, 2+, 3+, 4+, 5+, 6+ | 00000001 | 1 |
@@ -77,7 +77,7 @@ Each bit of the $23 parameter controls the direction of an axis, starting with t
 If several axes must go in the direction of the min, simply add the values.  
 Examples:  
 
-| Axe N° +/-,... | Valeur binaire | Valeur décimale |
+| Axe N° +/-,... | Binary | Decimal |
 | --- | :-: | --: |
 | 1-, 2-, 3+, 4+, 5+, 6+ | 00000011 | 2 + 1 = 3 |
 | 1-, 2+, 3-, 4+, 5+, 6+ | 00000101 | 4 + 1 = 5 |
