@@ -1,5 +1,10 @@
+
+<h3 align="center">Also visit the main site's <a href="http://www.github.com/gnea/grbl/wiki/">Wiki pages</a> for documentation of original Grbl.</h3>
+
 ***
-_Welcome to the grbl-Mega-5X wiki! Please feel free to modify these pages to help keep Grbl up-to-date!_
+<p align="center">
+<i>Welcome to the grbl-Mega-5X wiki! Please feel free to modify these pages to help keep Grbl up-to-date!</i>
+</p>
 
 ![GitHub Logo](https://github.com/fra589/grbl-Mega-5X/blob/edge/doc/images/Mega-5X-logo.svg)
 
