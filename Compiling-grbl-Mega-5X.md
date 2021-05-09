@@ -93,23 +93,6 @@ You can use the Arduino platform as well since it comes with most of the stuff y
 9. Once rebooted, open a windows command prompt (Search for 'command prompt'). Navigate to the Grbl source folder via 'cd' change directory commands. In the root of the Grbl source directory, where the Makefile is located, first type 'make clean' to wipe any old build files, then type 'make' and Grbl should compile.
 
 
-
-**An alternative is to use Atmel Studio**, a customized version of Visual Studio.
-
-_Last update: 2014-07-18 by gerritv (tested on Windows 8.1, 64bit)_
-
-* Install Atmel Studio
-* Install the Create From Makefile Extension (Tools/Extension Manager)
-* run Tools/Create Project From Makefil
-* select the Makefile from your grbl code directory
-* Select Device, use ATmega328p for the Arduino Uno
-* In Projects/Properties, uncheck Use External Makefile
-* Add -DF_CPU=16000000 -mmcu=atmega328p to Project/Properties/Toolchain/AVR Gnu Compiler/Miscellaneous Other Flags
-
-The last 2 steps need to be done for both Debug and Release configurations
-
-Enjoy the benefits of Visual Studio for Atmel/AVR
-
 ## For Linux:
 _Last updated: 2012-03-02 by speters. (Tested on ???)_
 
