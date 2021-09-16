@@ -424,47 +424,56 @@ Feedback messages provide non-critical information on what Grbl is doing, what i
 
     - The `PRB:` probe parameter message includes an additional `:` and suffix value is a boolean. It denotes whether the last probe cycle was successful or not.
 
-  - `[VER:]` and `[OPT:]`: Indicates build info data from a `$I` user query. These build info messages are followed by an `ok` to confirm the `$I` was executed, like this:
+  - `[VER:]`, `[AXS:]` and `[OPT:]`: Indicates build info data from a `$I` user query. These build info messages are followed by an `ok` to confirm the `$I` was executed, like this:
 
       ```
-      [VER:1.1d.20161014:]
-      [OPT:,15,128]
+      [VER:1.2a.20210912:]
+      [AXS:5:XYZAB]
+      [OPT:,31,255,48]
       ok
       ```
 
       ```
-      [VER:1.1d.20161014:Some string]
-      [OPT:VL,15,128]
+      [VER:1.2a.20210912:Some string]
+      [AXS:5:XYZAB]
+      [OPT:VNMGH,35,255,48]
       ok
       ```
       
   	- `[VER:]` contains build version info and build date.
       - a string may appear after the second `:` colon. It is a stored EEPROM string a user via a `$I=line` command or OEM can place there for personal use or tracking purposes.
 
+        - `[AXS:]` contain the axis definition.
+      - axis number after the first `:` colon,
+      - axis names list after the second `:` colon.
+
   	- `[OPT:]` line follows immediately after and contains character codes for compile-time options that were either enabled or disabled. 
       - The codes are defined below and a CSV file is also provided for quick parsing. This is generally only used for diagnosing firmware bugs or compatibility issues. 
       - The value after the first comma contains the `blockBufferSize`, as int.
       - The value after the second comma contains the `rxBufferSize`, as int.
+      - The value after the third comma contain the `settings.flags`, as int.
 
 | `OPT` Code | Setting Description, Units |
 |:-------------:|----|
 | **`V`** | Variable spindle enabled |
 | **`N`** | Line numbers enabled |
 | **`M`** | Mist coolant enabled |
+| **`G`** | Safety door support enabled |
 | **`C`** | CoreXY enabled |
 | **`P`** | Parking motion enabled |
 | **`Z`** | Homing force origin enabled |
 | **`H`** | Homing single axis enabled |
 | **`T`** | Two limit switches on axis enabled |
 | **`A`** | Allow feed rate overrides in probe cycles |
+| **`0`** | Spindle enable off with zero speed |
+| **`R`** | Allow parking feed rate overrides |
+| **`L`** | Homing init lock disabled |
 | **`*`** | Restore all EEPROM disabled |
 | **`$`** | Restore EEPROM `$` settings disabled |
 | **`#`** | Restore EEPROM parameter data disabled |
 | **`I`** | Build info write user string disabled |
 | **`E`** | Force sync upon EEPROM write disabled |
 | **`W`** | Force sync upon work coordinate offset change disabled |
-| **`L`** | Homing init lock sets Grbl into an alarm state upon power up|
-| **`2`** | Dual axis motors with self-squaring enabled |
 
   - `[echo:]` : Indicates an automated line echo from a command just prior to being parsed and executed. May be enabled only by a config.h option. Often used for debugging communication issues. A typical line echo message is shown below. A separate `ok` will eventually appear to confirm the line has been parsed and executed, but may not be immediate as with any line command containing motions.
       ```
