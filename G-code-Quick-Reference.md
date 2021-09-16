@@ -7,8 +7,7 @@
 - G20, G21: Units
 - G28, G30: Go to Pre-Defined Position
 - G28.1, G30.1: Set Pre-Defined Position
-- G38.2: Probing
-- G38.3, G38.4, G38.5: Probing
+- G38.2, G38.3, G38.4, G38.5: Probing
 - G40: Cutter Radius Compensation Modes OFF (Only)
 - G43.1, G49: Dynamic Tool Length Offsets
 - G53: Move in Absolute Coordinates
@@ -26,4 +25,6 @@
 - M7* , M8, M9: Coolant Control
 - M56* : Parking Motion Override Control
   - Grbl-specific parking motion override control with an M56 command, where `M56 P0`temporarily disables parking motions and `M56`/`M56 Px` with `x` greater than zero re-enables them.
+- M62, M63, M64, M65: Digital outputs
+
   (*) denotes commands not enabled in config.h by default.
