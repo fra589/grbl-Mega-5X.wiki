@@ -76,7 +76,7 @@ List of Supported G-Codes in Grbl v1.1:
   - Coolant Control: M7*, M8, M9
   - Spindle Control: M3, M4, M5
   - Digital output control: M62, M63, M64, M65
-  - Valid Non-Command Words: F, I, J, K, L, N, P, R, S, T, X, Y, Z, A, B, C
+  - Valid Non-Command Words: F, I, J, K, L, N, P, R, S, T, X, Y, Z, A, B, C, U, V, W
 ```
 
 -------------
