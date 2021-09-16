@@ -440,14 +440,14 @@ Feedback messages provide non-critical information on what Grbl is doing, what i
       ok
       ```
       
-  	- `[VER:]` contains build version info and build date.
+    - `[VER:]` contains build version info and build date.
       - a string may appear after the second `:` colon. It is a stored EEPROM string a user via a `$I=line` command or OEM can place there for personal use or tracking purposes.
 
-        - `[AXS:]` contain the axis definition.
-      - axis number after the first `:` colon,
-      - axis names list after the second `:` colon.
+    - `[AXS:]` contain the axis definition.
+      - after the first `:` colon, the axis number definition is displayed as int,
+      - after the second `:` colon, the axis names list is displayed as a string of axis number length.
 
-  	- `[OPT:]` line follows immediately after and contains character codes for compile-time options that were either enabled or disabled. 
+    - `[OPT:]` line follows immediately after and contains character codes for compile-time options that were either enabled or disabled. 
       - The codes are defined below and a CSV file is also provided for quick parsing. This is generally only used for diagnosing firmware bugs or compatibility issues. 
       - The value after the first comma contains the `blockBufferSize`, as int.
       - The value after the second comma contains the `rxBufferSize`, as int.
