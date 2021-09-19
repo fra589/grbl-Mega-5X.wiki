@@ -13,9 +13,10 @@ As defined in [cpu_map.h](https://github.com/fra589/grbl-Mega-5X/blob/edge/grbl/
 - Axis 4 (default to A) motor is at the E0 place and axis 5 (default to B) motor is at the E1 place,
 - Spindle enable is on D4
 - Spindle direction is on D5
-- Spindle PWM is on D8
+- Spindle PWM is on D8 (0-12v on RAMPS by default), it can be moved to D6 or D11 (0-5v) by editing config.h
 - Coolant mist is on D9
 - Coolant flood is on D10
+- There is 4 digital output controlled by tht M62 to M65 GCode commands on D16, D17, D23 and D25
 ### INPUTS
 - X, Y & Z end stops for min and max are in their standard place too,
 - Axis 4 & 5 end stops are on those pins on Aux-2,
@@ -29,7 +30,7 @@ As defined in [cpu_map.h](https://github.com/fra589/grbl-Mega-5X/blob/edge/grbl/
 - Cycle start switch is on A11,
 - Safety door switch is on A12,
 
-Location of ports by their name is here : [Arduinomega1-4connectors.png](http://reprap.org/mediawiki/images/c/ca/Arduinomega1-4connectors.png)
+Location of ports on RAMPS by their name is here : [Arduinomega1-4connectors.png](http://reprap.org/mediawiki/images/c/ca/Arduinomega1-4connectors.png)
 
 ---
 
