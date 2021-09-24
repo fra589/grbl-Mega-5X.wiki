@@ -64,7 +64,7 @@ Note that this list does not include the non-modal g-code commands group and the
 `$I` - View build info
 This prints the Grbl version and source code build date. Optionally, `$I` can also store a short string to help identify which CNC machine you are communicating with, if you have more than machine using Grbl. To set this string, send Grbl `$I=xxx`, where `xxx` is your customization string that is less than 80 characters.
 
-#`$N` - View startup blocks
+### `$N` - View startup blocks
 `$Nx` are the startup blocks that Grbl runs every time you power on Grbl or reset Grbl. Grbl can store 2 blocks of G-code as a system default.
 
 `$Nx=` - Save startup block
