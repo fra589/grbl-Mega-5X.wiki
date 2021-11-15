@@ -689,7 +689,7 @@ Feedback messages provide non-critical information on what Grbl is doing, what i
 
 	- **Accessory State:**
 
-		- `A:SFM` indicates the current state of accessory machine components, such as the spindle, coolant and digital outputs.
+		- `A:SCFMD` indicates the current state of accessory machine components, such as the spindle, coolant and digital outputs.
 
 		- Due to the new toggle overrides, these machine components may not be running according to the g-code program. This data is provided to ensure the user knows exactly what Grbl is doing at any given time.
 		
@@ -697,9 +697,9 @@ Feedback messages provide non-critical information on what Grbl is doing, what i
 
 		- `S` indicates spindle is enabled in the CW direction. This does not appear with `C`.
 		- `C` indicates spindle is enabled in the CCW direction. This does not appear with `S`.
-        	- `F` indicates flood coolant is enabled.
-        	- `M` indicates mist coolant is enabled.
-        	- `Dxxxx` indicate the status of the 4 digital outputs. x The `x` value is 1 if the output is on, or 0 it it's off. The four 0 or 1 values are for the output numbers 3, 2, 1 and 0. for example, `D0100` mean than the digital output 2 is on, other are off. `D1010` mean than the outputs 1 and 3 are on.
+		- `F` indicates flood coolant is enabled.
+		- `M` indicates mist coolant is enabled.
+		- `Dxxxx` indicate the status of the 4 digital outputs. x The `x` value is 1 if the output is on, or 0 it it's off. The four 0 or 1 values are for the output numbers 3, 2, 1 and 0. for example, `D0100` mean than the digital output 2 is on, other are off. `D1010` mean than the outputs 1 and 3 are on.
 		
 	   - Assume accessory state letters are presented in no particular order.
       
