@@ -30,7 +30,8 @@ As defined in [cpu_map.h](https://github.com/fra589/grbl-Mega-5X/blob/edge/grbl/
 - Cycle start switch is on A11,
 - Safety door switch is on A12,
 
-Location of ports on RAMPS by their name is here : [Arduinomega1-4connectors.png](http://reprap.org/mediawiki/images/c/ca/Arduinomega1-4connectors.png)
+Location of ports on RAMPS by their name is here : [Arduinomega1-4connectors.png](http://reprap.org/mediawiki/images/c/ca/Arduinomega1-4connectors.png)  
+See also the [ATmega2560-Arduino pin mapping](https://docs.arduino.cc/hacking/hardware/PinMapping2560).
 
 ---
 
