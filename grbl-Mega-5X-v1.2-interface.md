@@ -708,7 +708,8 @@ Feedback messages provide non-critical information on what Grbl is doing, what i
 			- `C` indicates spindle is enabled in the CCW direction. This does not appear with `S`.
 			- `F` indicates flood coolant is enabled.
 			- `M` indicates mist coolant is enabled.
-			- `Dxxxx` indicate the status of the 4 digital outputs. x The `x` value is 1 if the output is on, or 0 it it's off. The four 0 or 1 values are for the output numbers 3, 2, 1 and 0. for example, `D0100` mean than the digital output 2 is on, other are off. `D1010` mean than the outputs 1 and 3 are on.
+			- `Dxxxx` (or Dxxxxxxxx) indicate the status of the 4 digital outputs (or 4 input & 4 output). x The `x` value is 1 if the output (or input) is on, or 0 it it's off. The four 0 or 1 values are for the output numbers 3, 2, 1 and 0. for example, `D0100` mean than the digital output 2 is on, other are off. `D1010` mean than the outputs 1 and 3 are on.
+if `USE_DIGITAL_INPUT` is enabled, the output will give 8 bits values 0 or 1, with the 4 first bit for input status numbers 3, 2, 1 & 0 and the 4 last bits for outputs status.
 
 		- Assume accessory state letters are presented in no particular order.
       
