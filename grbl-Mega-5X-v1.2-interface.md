@@ -476,13 +476,13 @@ Feedback messages provide non-critical information on what Grbl is doing, what i
 | **`S`** | Use different spindle output pin in laser mode | enabled |
 | **`D`** | Digital input | enabled |
 | **`Q`** | Analog output (PWM) | enabled |
-| **`A`** | Allow feed rate overrides in probe cycles |
-| **`0`** | Spindle enable off with zero speed |
-| **`R`** | Allow parking feed rate overrides |
+| **`A`** | Allow feed rate overrides in probe cycles | enabled |
+| **`0`** | Spindle enable off with zero speed | enabled |
+| **`R`** | Allow parking feed rate overrides | enabled |
 | **`L`** | Homing init lock | disabled |
 | **`*`** | Restore all EEPROM | disabled |
-| **`$`** | Restore EEPROM `$` | settings disabled |
-| **`#`** | Restore EEPROM parameter | data disabled |
+| **`$`** | Restore EEPROM `$` settings | disabled |
+| **`#`** | Restore EEPROM parameter data | disabled |
 | **`I`** | Build info write user string | disabled |
 | **`E`** | Force sync upon EEPROM write | disabled |
 | **`W`** | Force sync upon work coordinate offset change | disabled |
@@ -728,3 +728,12 @@ if `USE_DIGITAL_INPUT` is enabled in config.h, the output will give 8 bits value
 			- It is disabled in the config.h file. No `$` mask setting available.
 			- If override refresh counter is in-between intermittent reports.
 			- `WCO:` exists in current report during refresh. Automatically set to try again on next report.
+
+	- **Analog Output State:**
+
+		- Depending on `$10` status report mask settings, analog output value may be sent as either:
+
+			- `Qw:6.02` Working (user unit) analog output value (float), when $10 report working units,
+			- `Qm:127` Machine PWM output duty cycle value (integer), when $10 report machin units. Displayed value is from 1 to 1024 for 16 bits PWM timers and from 1 to 255 for 8 bits PWM timers.
+
+		- This data field will not appear if analog output is off.
