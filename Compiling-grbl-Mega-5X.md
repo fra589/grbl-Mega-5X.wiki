@@ -12,7 +12,7 @@ _**NOTE: Before starting, delete prior Grbl library installations from the Ardui
  * Click the ```Download ZIP```
  * Unzip the download and you'll have a folder called ```grbl-XXX```, where `XXX` is the release version. 
 2. Launch the Arduino IDE
- * If the followint steps failed, make sure you are using the most recent version of the Arduino IDE!
+ * If the following steps fail, make sure you are using the most recent version of the Arduino IDE!
 3. Load the ```grbl folder``` (which is under the top level ```grbl-XXX``` folder) into the Arduino IDE as a Library.
  * Click the ```Sketch``` drop-down menu, navigate to ```Include Library``` and select ```Add .ZIP Library```. The ```Add .ZIP Library``` command supports both a .ZIP file or a folder. In our case, there is no ```.ZIP``` file.
  * You can confirm that the library has been added. Click the ```Sketch``` drop-down menu again, navigate to ```Include Library```, then scroll to the bottom of the list where you should see ```grbl```.
