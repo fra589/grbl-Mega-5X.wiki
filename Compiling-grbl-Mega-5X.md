@@ -18,6 +18,7 @@ _**NOTE: Before starting, delete prior Grbl library installations from the Ardui
  * You can confirm that the library has been added. Click the ```Sketch``` drop-down menu again, navigate to ```Include Library```, then scroll to the bottom of the list where you should see ```grbl```.
  * **IMPORTANT:** Select the ```grbl``` folder **_inside_** the ```grbl-XXX``` folder, which **only** contains the source files and an example directory.
  * If you accidentally select the `.zip` file or the wrong folder, you will need to navigate to your Arduino library, delete the mistake, and re-do Step 3.
+ * Nota: New version Arduino V2.x can't select regular directory as library. You need to zip the ```grbl``` folder to ```grbl.zip``` to be able to select it when importing it as library.
 4. Open the `GrblUpload` Arduino example.
  * Click the ```File``` down-down menu, navigate to ```Examples->Grbl```, and select ```GrblUpload```.
  * Do not alter this example in any way! Grbl does not use any Arduino code. Altering this example may cause the Arduino IDE to reference Arduino code and compiling will fail.
