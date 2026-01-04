@@ -1,7 +1,7 @@
 # Commutateurs de fin de course et prise d'origine
 
 ## Préambule
-grbl-Mega-5X est une évolution du programme original [grlbl](https://github.com/gnea/grbl) qui ne possède qu'une seule connection d'interrupteur de fin de course par axe.  
+grbl-Mega-5X est une évolution du programme original [grbl](https://github.com/gnea/grbl) qui ne possède qu'une seule connection d'interrupteur de fin de course par axe.  
 Cette évolution est basée sur l'utilisation de la carte d'extension RAMPS qui offre 2 connections de fin de course par axes, une limite minimum et une autre maximum. Le logiciel ne fait pas la différence entre les limites min et max et se comporte comme si les 2 interrupteurs étaient connectés en série.  
   
 ## Cablage par défaut  
